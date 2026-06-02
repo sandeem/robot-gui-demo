@@ -1,0 +1,10 @@
+# Robot Control GUI Demo - Dependencies
+# No external dependencies required - uses Python standard library
+# Tkinter is included with Python by default
+
+# Optional: For enhanced styling (uncomment if needed)
+# ttkthemes>=3.2.0
+
+# Optional: For 3D visualization (future enhancement)
+# matplotlib>=3.5.0
+# numpy>=1.21.0
